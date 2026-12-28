@@ -86,6 +86,51 @@ footer {
     color: aliceblue;
 }
 
+
+
+/* BOTON VOLVER ARRIBA */
+
+#btnVolverArriba {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+
+    width: 50px;
+    height: 50px;
+
+    background-color: #ff8500;
+    color: #222;
+
+    border: 3px solid #111;
+    border-radius: 12px;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    cursor: pointer;
+    box-shadow: 5px 5px 0 #111;
+
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+#btnVolverArriba:hover {
+    background-color: #ffb000;
+    transform: translateY(-4px);
+}
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 600px) {
+    #btnVolverArriba {
+        width: 42px;
+        height: 42px;
+        bottom: 15px;
+        right: 15px;
+        font-size: 25px;
+    }
+}
+
+
 .dark .card {
     border: 1px solid aliceblue;
     background-color: #2c2a2a;
