@@ -23,3 +23,18 @@ const app = new Vue({
         }
     }
 })
+
+
+
+// VOLVER ARRIBA
+
+const btnVolverArriba = document.querySelector('#btnVolverArriba');
+
+if (btnVolverArriba) {
+    btnVolverArriba.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+}
